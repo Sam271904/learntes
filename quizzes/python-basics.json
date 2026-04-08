@@ -1,0 +1,75 @@
+{
+  "title": "Python基础知识测试",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Python是什么类型的编程语言？",
+      "options": ["编译型语言", "解释型语言", "汇编语言", "机器语言"],
+      "answer": 1,
+      "explanation": "Python是解释型语言，代码在运行时由Python解释器逐行执行，无需编译成机器码。"
+    },
+    {
+      "id": 2,
+      "question": "下列哪个是Python的正确变量命名？",
+      "options": ["2myvar", "my-var", "my_var", "my var"],
+      "answer": 2,
+      "explanation": "Python变量名只能包含字母、数字和下划线，且不能以数字开头。my_var符合规则。"
+    },
+    {
+      "id": 3,
+      "question": "Python中如何定义一个列表？",
+      "options": ["(1, 2, 3)", "[1, 2, 3]", "{1, 2, 3}", "<1, 2, 3>"],
+      "answer": 1,
+      "explanation": "Python中列表使用方括号[]定义，元组使用圆括号()，集合使用花括号{}。"
+    },
+    {
+      "id": 4,
+      "question": "print(type([]))的输出是什么？",
+      "options": ["<class 'list'>", "<class 'array'>", "<class 'tuple'>", "<class 'dict'>"],
+      "answer": 0,
+      "explanation": "空列表的类型是list，这是Python的内置类型。"
+    },
+    {
+      "id": 5,
+      "question": "Python中的PEP8是什么？",
+      "options": ["一个Python版本", "Python代码风格指南", "一个测试框架", "一个打包工具"],
+      "answer": 1,
+      "explanation": "PEP8是Python的代码风格指南，定义了Python代码的格式化规范。"
+    },
+    {
+      "id": 6,
+      "question": "如何获取列表[1,2,3,4,5]的长度？",
+      "options": ["length([1,2,3,4,5])", "len([1,2,3,4,5])", "size([1,2,3,4,5])", "count([1,2,3,4,5])"],
+      "answer": 1,
+      "explanation": "len()是Python的内置函数，用于获取序列（列表、元组、字符串等）的长度。"
+    },
+    {
+      "id": 7,
+      "question": "Python中字符串可以使用什么引号定义？",
+      "options": ["只支持单引号", "只支持双引号", "单引号和双引号都可以", "只能使用三引号"],
+      "answer": 2,
+      "explanation": "Python支持单引号'和双引号\"定义字符串，两者功能相同，只是风格不同。"
+    },
+    {
+      "id": 8,
+      "question": "下列哪个关键字用于定义函数？",
+      "options": ["function", "def", "func", "define"],
+      "answer": 1,
+      "explanation": "Python使用def关键字来定义函数，如：def my_function():"
+    },
+    {
+      "id": 9,
+      "question": "Python中的字典(Dict)使用什么键值对结构？",
+      "options": ["[]", "()", "{}", "{}但值可以是任意类型", "无法存储键值对"],
+      "answer": 2,
+      "explanation": "Python字典使用花括号{}，每个元素是key:value形式的键值对，如{'name': 'Tom'}。"
+    },
+    {
+      "id": 10,
+      "question": "range(5)的返回值是多少？",
+      "options": ["[0, 1, 2, 3, 4]", "0,1,2,3,4", "[1, 2, 3, 4, 5]", "[0, 1, 2, 3, 4, 5]"],
+      "answer": 0,
+      "explanation": "range(5)生成0到4的序列，不包括5。range(n)生成0到n-1的序列。"
+    }
+  ]
+}
